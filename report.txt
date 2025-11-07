@@ -1,0 +1,13 @@
+Report on White Wine
+
+The white wine dataset 
+
+Data cleaning summary
+This is an important part of the project and it's not to be overlooked because it's crucial to the EDA. In the data cleaning
+-   checked for missing and duplicate values and handled them appropriately
+-   verified the dataytpes to make sure they're consistent; all data types are numerical
+
+Exploratory Data Analysis (EDA)
+The EDA tells more about the data and let us understand it. The steps taken are;
+-   Univariate analysis: This is an analysis on all the numerical features in the dataset and plottin them
+-   Correlation of features with target variable (quality): we checked the strength and direction of the relationship of our features. here, it shows the alcohol has the strongest correlation 
